@@ -53,7 +53,6 @@ export function TopBar() {
                     }
                   `}
                 >
-                  {item.label}
                   {isActive && (
                     <motion.div
                       layoutId="activeTab"
