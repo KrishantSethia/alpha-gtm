@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/mission-control/page": "app/mission-control/page.js",
+  "/gtm-lab/page": "app/gtm-lab/page.js",
+  "/forensic-agent/page": "app/forensic-agent/page.js"
+}
